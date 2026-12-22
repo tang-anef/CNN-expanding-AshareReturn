@@ -1,0 +1,63 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+
+# ===== 虚拟环境 =====
+venv/
+.venv/
+env/
+.env
+.env.*
+
+# ===== 大数据 / 模型权重 / 压缩包（不进仓库）=====
+data/*
+datasets/
+my_data/
+pt/
+week_pt/
+checkpoints/
+ckpt/
+weights/
+runs/
+wandb/
+mlruns/
+outputs/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.pkl
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.log
+
+# ===== 只保留样例数据与结果小表（必须放在上面忽略规则之后）=====
+!data/sample/
+!data/sample/**
+!results/
+!results/**
+
+# ===== 系统 / IDE =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ===== 密钥 =====
+*.key
+*.pem
+secrets.json
+*.dta
